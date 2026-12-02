@@ -26,6 +26,28 @@ Abre en el navegador el enlace de tu firma (con o sin aviso de privacidad):
 - No cambies el tamaño de los logos dentro del editor de firma.
 - Si cambian tus datos, pide que actualicen la firma en lugar de editarla a mano.
 
+## Outlook clásico de Windows: tus correos salen con muchos adjuntos (image001.png, image002.png…)
+
+Outlook clásico guarda en tu PC una copia de las imágenes de la firma y las manda **incrustadas** en cada correo,
+en lugar de dejar el enlace. El destinatario ve una lista de adjuntos `image0XX.png` (14 por firma) y, en una
+respuesta, se multiplican: cada firma del historial citado vuelve a ir incrustada. La firma está bien; es un ajuste
+de Outlook clásico. Dos formas de arreglarlo:
+
+**A. Pasarte al Outlook nuevo (lo más fácil).** Activa el interruptor **Nuevo Outlook** arriba a la derecha,
+vuelve a pegar la firma en **Configuración → Cuentas → Firmas** y elígela para mensajes nuevos y respuestas.
+El Outlook nuevo deja las imágenes enlazadas.
+
+**B. Seguir en Outlook clásico y que no incruste las imágenes.**
+
+1. Cierra Outlook.
+2. Pulsa **Windows + R**, escribe `regedit` y pulsa **Aceptar**.
+3. Ve a `HKEY_CURRENT_USER\Software\Microsoft\Office\16.0\Outlook\Options\Mail`.
+4. Clic derecho en el panel de la derecha → **Nuevo → Valor de DWORD (32 bits)**, nómbralo
+   `Send Pictures With Document` y déjalo en `0`.
+5. Abre Outlook, borra la firma de Orchid y vuelve a crearla pegándola desde el enlace (paso 1 de arriba).
+
+En los dos casos, mándate un correo de prueba: no debe llevar adjuntos `image0XX.png`.
+
 ## Aviso de privacidad: ¿con o sin?
 
 - **Con aviso**: el aviso va dentro de la firma, justo debajo de tus datos, en cada mensaje y en cada respuesta.
