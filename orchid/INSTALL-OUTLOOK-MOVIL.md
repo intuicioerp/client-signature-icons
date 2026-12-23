@@ -41,7 +41,7 @@ www.orchidmove.com
 ```
 Lety de los Santos
 Operations Manager | Orchid MoveMex Enterprises®
-Tel.: +52 55 6530 5480
+Tel.: +52 55 2399 1751
 lety@orchidmove.com
 www.orchidmove.com
 ```
